@@ -1,37 +1,37 @@
 Severity level shown: Notable
 
-Bristol — Cold: highest chance 6% on Jan 01 (Low). No high-risk days in this period.
-Bristol — Cold & Wet: highest chance 4% on Dec 26 (Low). No high-risk days in this period.
-Bristol — Cold & Windy: highest chance 9% on Dec 31 (Low). No high-risk days in this period.
-Bristol — Hot: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Bristol — Hot & Humid: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Bristol — Wet: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Bristol — Windy: highest chance 56% on Dec 07 (High). Days to watch (High+): Dec 07.
-Kent — Cold: highest chance 6% on Jan 01 (Low). No high-risk days in this period.
+Bristol — Cold: highest chance 3% on Jan 01 (Low). No high-risk days in this period.
+Bristol — Cold & Wet: highest chance 4% on Dec 25 (Low). No high-risk days in this period.
+Bristol — Cold & Windy: highest chance 8% on Dec 29 (Low). No high-risk days in this period.
+Bristol — Hot: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Bristol — Hot & Humid: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Bristol — Wet: highest chance 2% on Dec 21 (Low). No high-risk days in this period.
+Bristol — Windy: highest chance 65% on Dec 07 (Very High). Days to watch (High+): Dec 07.
+Kent — Cold: highest chance 3% on Jan 01 (Low). No high-risk days in this period.
 Kent — Cold & Wet: highest chance 6% on Dec 26 (Low). No high-risk days in this period.
-Kent — Cold & Windy: highest chance 9% on Dec 31 (Low). No high-risk days in this period.
-Kent — Hot: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Kent — Hot & Humid: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Kent — Wet: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Kent — Windy: highest chance 54% on Dec 07 (High). Days to watch (High+): Dec 07.
+Kent — Cold & Windy: highest chance 8% on Dec 29 (Low). No high-risk days in this period.
+Kent — Hot: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Kent — Hot & Humid: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Kent — Wet: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Kent — Windy: highest chance 62% on Dec 07 (Very High). Days to watch (High+): Dec 07.
 Newport — Cold: highest chance 2% on Dec 19 (Low). No high-risk days in this period.
-Newport — Cold & Wet: highest chance 4% on Dec 26 (Low). No high-risk days in this period.
-Newport — Cold & Windy: highest chance 6% on Dec 28 (Low). No high-risk days in this period.
-Newport — Hot: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Newport — Hot & Humid: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Newport — Wet: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Newport — Windy: highest chance 56% on Dec 07 (High). Days to watch (High+): Dec 07.
-Providence — Cold: highest chance 6% on Jan 01 (Low). No high-risk days in this period.
+Newport — Cold & Wet: highest chance 3% on Jan 01 (Low). No high-risk days in this period.
+Newport — Cold & Windy: highest chance 6% on Dec 31 (Low). No high-risk days in this period.
+Newport — Hot: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Newport — Hot & Humid: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Newport — Wet: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Newport — Windy: highest chance 69% on Dec 07 (Very High). Days to watch (High+): Dec 07.
+Providence — Cold: highest chance 4% on Dec 29 (Low). No high-risk days in this period.
 Providence — Cold & Wet: highest chance 6% on Dec 26 (Low). No high-risk days in this period.
-Providence — Cold & Windy: highest chance 9% on Dec 31 (Low). No high-risk days in this period.
-Providence — Hot: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Providence — Hot & Humid: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Providence — Wet: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Providence — Windy: highest chance 48% on Dec 07 (High). Days to watch (High+): Dec 07.
-Washington — Cold: highest chance 6% on Jan 01 (Low). No high-risk days in this period.
-Washington — Cold & Wet: highest chance 4% on Dec 26 (Low). No high-risk days in this period.
-Washington — Cold & Windy: highest chance 6% on Dec 31 (Low). No high-risk days in this period.
-Washington — Hot: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Washington — Hot & Humid: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Washington — Wet: highest chance 0% on Dec 03 (Low). No high-risk days in this period.
-Washington — Windy: highest chance 56% on Dec 07 (High). Days to watch (High+): Dec 07.
+Providence — Cold & Windy: highest chance 12% on Dec 29 (Moderate). No high-risk days in this period.
+Providence — Hot: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Providence — Hot & Humid: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Providence — Wet: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Providence — Windy: highest chance 52% on Dec 07 (High). Days to watch (High+): Dec 07.
+Washington — Cold: highest chance 3% on Jan 01 (Low). No high-risk days in this period.
+Washington — Cold & Wet: highest chance 4% on Dec 25 (Low). No high-risk days in this period.
+Washington — Cold & Windy: highest chance 6% on Dec 29 (Low). No high-risk days in this period.
+Washington — Hot: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Washington — Hot & Humid: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Washington — Wet: highest chance 0% on Dec 04 (Low). No high-risk days in this period.
+Washington — Windy: highest chance 67% on Dec 07 (Very High). Days to watch (High+): Dec 07.
